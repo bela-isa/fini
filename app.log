@@ -1,0 +1,98 @@
+2026-01-12 09:16:14,934 | INFO | Parseando banco interno a partir do texto...
+2026-01-12 09:16:14,935 | INFO | Região detectada no banco: RJ
+2026-01-12 09:16:14,937 | INFO | Região detectada no banco: SUL
+2026-01-12 09:16:14,938 | INFO | Região detectada no banco: LAGOS
+2026-01-12 09:16:14,944 | INFO | Banco interno parseado: 150 linhas.
+2026-01-12 10:25:04,318 | INFO | Parseando banco interno a partir do texto...
+2026-01-12 10:25:04,323 | INFO | Região detectada no banco: RJ
+2026-01-12 10:25:04,325 | INFO | Região detectada no banco: SUL
+2026-01-12 10:25:04,327 | INFO | Região detectada no banco: LAGOS
+2026-01-12 10:25:04,397 | INFO | Banco interno parseado: 150 linhas.
+2026-01-12 10:25:10,065 | INFO | Parseando banco interno a partir do texto...
+2026-01-12 10:25:10,066 | INFO | Região detectada no banco: RJ
+2026-01-12 10:25:10,070 | INFO | Região detectada no banco: SUL
+2026-01-12 10:25:10,072 | INFO | Região detectada no banco: LAGOS
+2026-01-12 10:25:10,074 | INFO | Banco interno parseado: 150 linhas.
+2026-01-12 10:25:10,087 | INFO | Processamento iniciado para: relatorio_RIO_SUL.xlsx
+2026-01-12 10:25:10,088 | INFO | Lendo Excel enviado pelo usuário...
+2026-01-12 10:25:11,871 | INFO | Excel: 30 linhas, 10 colunas.
+2026-01-12 10:25:11,872 | INFO | Coluna CPF detectada no Excel: CPF / CNPJ
+2026-01-12 10:25:11,909 | INFO | Coordenadores RJ detectados: 03665428777, 03384598717
+2026-01-12 10:25:11,910 | WARNING | CPF 10667578790 NÃO encontrado no banco interno.
+2026-01-12 10:25:11,911 | WARNING | CPF 07503996781 NÃO encontrado no banco interno.
+2026-01-12 10:25:11,972 | INFO | CSV gerado: output/usuarios_fini_20260112_102511.csv
+2026-01-12 10:25:34,927 | INFO | Parseando banco interno a partir do texto...
+2026-01-12 10:25:34,928 | INFO | Região detectada no banco: RJ
+2026-01-12 10:25:34,929 | INFO | Região detectada no banco: SUL
+2026-01-12 10:25:34,931 | INFO | Região detectada no banco: LAGOS
+2026-01-12 10:25:34,933 | INFO | Banco interno parseado: 150 linhas.
+2026-01-12 10:39:03,261 | INFO | Parseando banco interno...
+2026-01-12 10:39:03,269 | INFO | Banco interno carregado: 150 registros
+2026-01-12 10:39:27,978 | INFO | Parseando banco interno...
+2026-01-12 10:39:27,982 | INFO | Banco interno carregado: 150 registros
+2026-01-12 10:39:39,079 | INFO | Parseando banco interno...
+2026-01-12 10:39:39,084 | INFO | Banco interno carregado: 150 registros
+2026-01-12 10:39:39,097 | INFO | Lendo Excel de entrada: relatorio_SUL_LAGOS_RIO.xlsx
+2026-01-12 10:39:39,547 | INFO | Entrada: 18 linhas / 5 colunas
+2026-01-12 10:39:39,561 | INFO | Coords RJ detectados: 03665428777, 03384598717
+2026-01-12 10:39:39,698 | INFO | Arquivo gerado: output/resultado_preenchido_20260112_103939.xlsx
+2026-01-12 11:22:29,603 | INFO | Parseando banco interno...
+2026-01-12 11:22:29,666 | INFO | Banco interno carregado: 150 registros
+2026-01-12 11:35:07,668 | INFO | Parseando banco interno...
+2026-01-12 11:35:07,692 | INFO | Banco interno carregado: 150 registros
+2026-01-12 11:35:12,639 | INFO | Parseando banco interno...
+2026-01-12 11:35:12,644 | INFO | Banco interno carregado: 150 registros
+2026-01-12 11:35:12,655 | INFO | Lendo Excel de entrada: relatorio_RIO_CAPITAL.xlsx
+2026-01-12 11:35:12,708 | INFO | Entrada: 42 linhas / 5 colunas
+2026-01-12 11:35:12,739 | INFO | Coords RJ detectados: 03665428777, 03384598717
+2026-01-12 11:35:12,872 | INFO | Arquivo gerado: output/resultado_preenchido_20260112_113512.xlsx
+2026-01-12 14:37:55,695 | INFO | Parseando banco interno...
+2026-01-12 14:37:55,782 | INFO | Banco interno carregado: 150 registros
+2026-01-14 16:40:37,881 | INFO | Parseando banco interno...
+2026-01-14 16:40:37,895 | INFO | Banco interno carregado: 150 registros
+2026-01-14 16:41:14,113 | INFO | Parseando banco interno...
+2026-01-14 16:41:14,120 | INFO | Banco interno carregado: 150 registros
+2026-01-14 16:41:44,937 | INFO | Parseando banco interno...
+2026-01-14 16:41:44,945 | INFO | Banco interno carregado: 150 registros
+2026-01-14 16:41:44,956 | INFO | Lendo Excel de entrada: relatorio_RIO_SUL.xlsx
+2026-01-14 16:41:46,226 | INFO | Entrada: 30 linhas / 5 colunas
+2026-01-14 16:41:46,260 | INFO | Coords RJ detectados: 03665428777, 03384598717
+2026-01-14 16:41:46,404 | INFO | Arquivo gerado: output/resultado_preenchido_20260114_164146.xlsx
+2026-01-14 17:08:47,848 | INFO | Parseando banco interno...
+2026-01-14 17:08:47,906 | INFO | Banco interno carregado: 150 registros
+2026-01-14 17:08:47,994 | INFO | Lendo Excel de entrada: relatorio_RIO_SUL.xlsx
+2026-01-14 17:08:48,085 | INFO | Entrada: 30 linhas / 5 colunas
+2026-01-14 17:08:48,125 | INFO | Coords RJ detectados: 03665428777, 03384598717
+2026-01-14 17:08:48,297 | INFO | Arquivo gerado: output/resultado_preenchido_20260114_170848.xlsx
+2026-01-29 08:53:26,141 | INFO | Parseando banco interno...
+2026-01-29 08:53:26,152 | INFO | Banco interno carregado: 150 registros
+2026-01-29 10:49:13,008 | INFO | Parseando banco interno...
+2026-01-29 10:49:13,050 | INFO | Banco interno carregado: 150 registros
+2026-01-29 10:51:19,211 | INFO | Parseando banco interno...
+2026-01-29 10:51:19,264 | INFO | Banco interno carregado: 122 registros
+2026-01-29 10:51:49,194 | INFO | Parseando banco interno...
+2026-01-29 10:51:49,198 | INFO | Banco interno carregado: 122 registros
+2026-02-05 11:44:16,842 | INFO | Parseando banco interno...
+2026-02-05 11:44:16,853 | INFO | Banco interno carregado: 122 registros
+2026-02-05 11:49:18,594 | INFO | Parseando banco interno...
+2026-02-05 11:49:18,599 | INFO | Banco interno carregado: 122 registros
+2026-02-05 13:04:38,765 | INFO | Parseando banco interno...
+2026-02-05 13:04:38,818 | INFO | Banco interno carregado: 122 registros
+2026-02-05 13:04:42,718 | INFO | Parseando banco interno...
+2026-02-05 13:04:42,723 | INFO | Banco interno carregado: 122 registros
+2026-02-05 13:04:42,736 | INFO | Lendo Excel de entrada: fini-marco.xlsx
+2026-02-05 13:04:44,067 | INFO | Entrada: 84 linhas / 5 colunas
+2026-02-05 13:04:44,109 | INFO | Coords RJ detectados: 036.654.287-77, 033.845.987-17
+2026-02-05 13:04:44,339 | INFO | Arquivo gerado: output/resultado_preenchido_20260205_130444.xlsx
+2026-02-05 13:07:34,405 | INFO | Parseando banco interno...
+2026-02-05 13:07:34,410 | INFO | Banco interno carregado: 122 registros
+2026-02-05 13:07:38,145 | INFO | Parseando banco interno...
+2026-02-05 13:07:38,170 | INFO | Banco interno carregado: 122 registros
+2026-02-05 13:07:39,781 | INFO | Parseando banco interno...
+2026-02-05 13:07:39,785 | INFO | Banco interno carregado: 122 registros
+2026-02-05 13:07:39,795 | INFO | Lendo Excel de entrada: fini-marco.xlsx
+2026-02-05 13:07:39,825 | INFO | Entrada: 84 linhas / 5 colunas
+2026-02-05 13:07:39,855 | INFO | Coords RJ detectados: 036.654.287-77, 033.845.987-17
+2026-02-05 13:07:40,007 | INFO | Arquivo gerado: output/resultado_preenchido_20260205_130739.xlsx
+2026-02-06 14:05:36,415 | INFO | Parseando banco interno...
+2026-02-06 14:05:36,623 | INFO | Banco interno carregado: 122 registros
